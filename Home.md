@@ -8,4 +8,4 @@ Web dünyasının modern ve profesyonel yüzü [Hükümdar Bilişim](https://www
 
 Son derece incelik gerektiren yüzlerce algoritmanın birleştiği [web tasarımı](https://www.hukumdar.com.tr/) alanında çok sayıda ödül almış olan kuruluşumuz değerli müşterilerimizin göstermiş olduğu yüksek teveccühe layık olmanın bilinci ile yoluna kararlı bir şekilde devam etmektedir.
 
-Değişik dönemlerde bünyesine gokce bilisim, intaguar ve mediguark gibi [web tasarım](https://www.hukumdar.com.tr/) firmalarını katan Hükümdar Bilişim Hizmetleri web dünyasını uzman kadrosu ile şekillendirmeye devam ediyor.
+Değişik dönemlerde bünyesine gokce bilisim, intaguar ve mediguark gibi [web tasarım](https://www.hukumdar.com.tr/) firmalarını katan [hükümdar bilişim](https://www.hukumdar.com.tr/) Hizmetleri web dünyasını uzman kadrosu ile şekillendirmeye devam ediyor.
